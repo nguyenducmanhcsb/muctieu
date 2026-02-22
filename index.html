@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>XÁC ĐỊNH YẾU TỐ CHUYỂN ĐỘNG CỦA MỤC TIÊU</title>
+    <link rel="stylesheet" href="./src/style.css">
+    
+</head>
+<body>
+    <form name="input_form" action="javascript:validate();">
+        <table border="1px">
+            <tr> <!--hàng thứ 1-->
+                <th width="650px"> <!--Cột bên trái-->
+                    <!-- Tên bài toán -->
+                    <u>BÀI TOÁN</u>
+                    <h3>XÁC ĐỊNH YẾU TỐ CHUYỂN ĐỘNG CỦA MỤC TIÊU</h3>
+                    <!-- Bảng nhập số liệu -->
+                    <table>
+                        <tr>
+                            <th align="left">- Hướng đi tàu vận động HTm (độ)</th>
+                            <th>:<input type="text" name="_HTm" size="3" value="300" autocomplete="off"> </th>
+                        </tr>
+                        <tr>
+                            <th align="left">- Vận tốc tàu vận động Vm (M/h)</th>
+                            <th>:<input type="text" name="_Vm" size="3" value="18" autocomplete="off"> </th>
+                        </tr>
+                    </table>
+                    <!-- Bảng nhập t, PT, D -->
+                    <table>
+                        <tr>
+                            <th align="left">- Lúc T0 (phút)</th>
+                            <th>:<input type="text" name="_T0" size="3" value="0" autocomplete="off"></th>
+                            <th align="left">Phương vị PTm0 (độ)</th>
+                            <th>:<input type="text" name="_PTm0" size="3" value="280" autocomplete="off"></th>
+                            <th align="left">Cự ly D0</th>
+                            <th>:<input type="text" name="_D0" size="3" value="95" autocomplete="off" ></th>
+                        </tr>
+                        <tr>
+                            <th align="left">- Lúc T1 (phút)</th>
+                            <th>:<input type="text" name="_T1" size="3" value="2" autocomplete="off"></th>
+                            <th align="left">Phương vị PTm1 (độ)</th>
+                            <th>:<input type="text" name="_PTm1" size="3" value="284" autocomplete="off"></th>
+                            <th align="left">Cự ly D1</th>
+                            <th>:<input type="text" name="_D1" size="3" value="89" autocomplete="off"></th>
+                        </tr>
+                        <tr>
+                            <th align="left">- Lúc T2 (phút)</th>
+                            <th>:<input type="text" name="_T2" size="3" value="4" autocomplete="off"></th>
+                            <th align="left">Phương vị PTm2 (độ)</th>
+                            <th>:<input type="text" name="_PTm2" size="3" value="289" autocomplete="off"></th>
+                            <th align="left">Cự ly D2</th>
+                            <th>:<input type="text" name="_D2" size="3" value="82" autocomplete="off"></th>
+                        </tr>
+                        <tr>
+                            <th align="left">- Lúc T3 (phút)</th>
+                            <th>:<input type="text" name="_T3" size="3" value="6" autocomplete="off" ></th>
+                            <th align="left">Phương vị PTm3 (độ)</th>
+                            <th>:<input type="text" name="_PTm3" size="3" value="294" autocomplete="off" ></th>
+                            <th align="left">Cự ly D3</th>
+                            <th>:<input type="text" name="_D3" size="3" value="77" autocomplete="off"></th>
+                        </tr>
+                    </table>
+                    <button type="submit" value="Tính toán">TÍNH TOÁN</button> <button onclick="history.go(0)">BÀI MỚI</button>
+                        <!-- Bảng hiển thị KQ -->
+                        <table border="1px" width="600px">
+                            <tr>
+                                <th width = "100"><h4>HTrom</h4></th>
+                                <th width = "100"><h4>HTrok</h4></th>
+                                <th width = "100"><h4>Sro</h4></th>
+                                <th width = "100"><h4>Vro</h4></th>
+                                <th width = "100"><h4>HTk</h4></th>
+                                <th width = "100"><h4>Vk</h4></th>
+                            </tr>
+                            <tr height="30px">
+                                <th><p id="output_text_HTrom"></p></th>
+                                <th><p id="output_text_HTrok"></p></th>
+                                <th><p id="output_text_Sro"></p></th>
+                                <th><p id="output_text_Vro"></p></th>
+                                <th><p id="output_text_HTk"></p></th>
+                                <th><p id="output_text_Vk"></p></th>
+                            </tr>
+                        </table>
+                        <!-- Kết thúc bảng hiện thị KQ -->
+                    <p1 id="output_text_Baitoan"></p1> <!--Hiển thị đề bài-->
+                    <br>
+                    <p1 id="output_text_KQ"></p1>
+                </th>
+                <!-- Cột bên phải (hình vẽ) -->
+                <th>
+                    <canvas id="myCanvas" width="600" height="600"></canvas>
+                    <script src="./src/tinhtoan2_xacdinhcacyeutochuyendongcuamuctieu.js"></script>
+                </th>
+            </tr> <!--hết hàng thứ 1-->
+        </table>       
+       
+    </form>
+</body>
+<footer>
+    <h6>Nguyễn Đức Mạnh - Email:nguyenducmanhcsb12@gmail.com</h6>
+</footer>
+</html>
